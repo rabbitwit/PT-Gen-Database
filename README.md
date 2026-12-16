@@ -17,11 +17,11 @@ All data comes from Internet and is for learning purposes only!
 
 ## Update Status
 
-- Last update at: 2026-12-16 00:10:49 (CST, UTC+08:00)
+- Last update at: 2026-12-17 00:11:14 (CST, UTC+08:00)
 - Last data summary:
 
 ```
-2026-12-16 00:10:49
+2026-12-17 00:11:14
 ```
 
 - Report: Monthly Create, Daily Update
@@ -42,16 +42,16 @@ GitHub Pages is disabled to avoid deploy failures on large archives.
 | Source     | Count  |
 |------------|--------|
 | bangumi     | 62     |
-| douban     | 5832     |
+| douban     | 5875     |
 | douban_book     | 5     |
 | hongguo     | 2     |
 | imdb     | 619     |
 | melon     | 4     |
 | qq_music     | 6     |
 | steam     | 69     |
-| tmdb     | 223     |
+| tmdb     | 225     |
 | trakt     | 111     |
-| **Total**  | **6933** |
+| **Total**  | **6978** |
 
 ### Data Format
 
